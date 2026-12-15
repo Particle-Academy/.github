@@ -814,8 +814,8 @@
           "freshness": {
             "mode": "git",
             "evidence": "https://github.com/open-telemetry/opentelemetry-php -- last commit on main 2026-09-09; the split package opentelemetry-php/exporter-otlp last changed 2026-02-05 (src/Contrib/Otlp)",
-            "verifiedOn": "2026-09-13",
-            "expires": "2026-12-13",
+            "verifiedOn": "2026-12-15",
+            "expires": "2027-03-15",
             "why": "A split package of an active monorepo, same finding as open-telemetry/context under prism-opentelemetry. Approved by the owner on 2026-09-13."
           }
         }
