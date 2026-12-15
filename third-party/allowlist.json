@@ -334,20 +334,20 @@
           "reason": "The charting library this package exists to wrap. Peer, never bundled.",
           "freshness": {
             "mode": "git",
-            "evidence": "https://github.com/apache/echarts -- last commit on the default branch 2026-09-12, pushed 2026-09-14",
-            "verifiedOn": "2026-09-13",
-            "expires": "2026-12-13",
-            "why": "Last npm publish 2026-05-19, but the Apache project is committed to daily. Override approved by the owner on 2026-09-13."
+            "evidence": "https://github.com/apache/echarts -- last commit on the default branch (master) 2026-12-10; latest npm release 6.1.0 on 2026-05-19",
+            "verifiedOn": "2026-12-15",
+            "expires": "2027-03-15",
+            "why": "Last npm publish 2026-05-19, but the Apache project is committed to daily. Override approved by the owner on 2026-09-13. Renewed 2026-12-15 to 2027-03-15 (previous override verified 2026-09-13, expired 2026-12-13): latest release 6.1.0 on 2026-05-19 is past the 92-day bar, last commit on master 2026-12-10 is within it. Renewed by an agent under the freshness rule (release or commit within 3 months); owner merges."
           }
         },
         "echarts-gl": {
           "reason": "ECharts' GL renderer, for the 3D chart types the wrapper exposes. Optional peer.",
           "freshness": {
             "mode": "git",
-            "evidence": "https://github.com/ecomfe/echarts-gl (the ECharts team's GL extension for Apache ECharts) -- last commit on master 2026-05-28, same day as npm 2.1.0; later pushes are Dependabot branches",
-            "verifiedOn": "2026-09-13",
-            "expires": "2026-12-13",
-            "why": "Past the 92-day bar on commits too, so this is NOT a liveness finding: it is the owner's decision (2026-09-13) that fancy-echarts supports Apache ECharts' own 3D extension. It stays an OPTIONAL peer, lazy-loaded only by <EChart3D>. Re-verify at expiry; if ecomfe/echarts-gl is still silent, bring it back to the owner rather than renewing."
+            "evidence": "https://github.com/ecomfe/echarts-gl (the ECharts team's GL extension for Apache ECharts) -- last commit on the default branch (master) 2026-11-07 (a maintainer docs commit, not Dependabot); latest npm release 2.1.0 on 2026-05-28",
+            "verifiedOn": "2026-12-15",
+            "expires": "2027-03-15",
+            "why": "At the 2026-09-13 verification this was past the 92-day bar on commits too, so it was NOT a liveness finding: it is the owner's decision (2026-09-13) that fancy-echarts supports Apache ECharts' own 3D extension. It stays an OPTIONAL peer, lazy-loaded only by <EChart3D>. Renewed 2026-12-15 to 2027-03-15 (previous override verified 2026-09-13, expired 2026-12-13): the repository is no longer silent -- last commit on master 2026-11-07 is within the bar, latest release 2.1.0 on 2026-05-28 is past it. Renewed by an agent under the freshness rule (release or commit within 3 months); owner merges. Re-verify at expiry; if ecomfe/echarts-gl has gone silent again, bring it back to the owner rather than renewing."
           }
         }
       }
@@ -363,10 +363,10 @@
           "reason": "The Google Maps engine adapter's loader. Google's own package.",
           "freshness": {
             "mode": "git",
-            "evidence": "https://github.com/googlemaps/js-api-loader -- last commit on the default branch 2026-09-13",
-            "verifiedOn": "2026-09-13",
-            "expires": "2026-12-13",
-            "why": "Last npm publish 2026-06-09, 96 days before verification, but Google's repository is actively committed to. Override approved by the owner on 2026-09-13."
+            "evidence": "https://github.com/googlemaps/js-api-loader -- last commit on the default branch (main) 2026-12-14; latest npm release 2.1.3 on 2026-09-22",
+            "verifiedOn": "2026-12-15",
+            "expires": "2027-03-15",
+            "why": "Last npm publish 2026-06-09, 96 days before verification, but Google's repository is actively committed to. Override approved by the owner on 2026-09-13. Renewed 2026-12-15 to 2027-03-15 (previous override verified 2026-09-13, expired 2026-12-13): latest release 2.1.3 on 2026-09-22 is past the 92-day bar, last commit on main 2026-12-14 is within it. Renewed by an agent under the freshness rule (release or commit within 3 months); owner merges."
           }
         }
       }
@@ -597,20 +597,20 @@
           "reason": "Peer of fancy-echarts, which the showcase demonstrates.",
           "freshness": {
             "mode": "git",
-            "evidence": "https://github.com/apache/echarts -- last commit on the default branch 2026-09-12, pushed 2026-09-14",
-            "verifiedOn": "2026-09-13",
-            "expires": "2026-12-13",
-            "why": "Last npm publish 2026-05-19, but the Apache project is committed to daily. Same finding as the fancy-echarts grant. Override approved by the owner on 2026-09-13."
+            "evidence": "https://github.com/apache/echarts -- last commit on the default branch (master) 2026-12-10; latest npm release 6.1.0 on 2026-05-19",
+            "verifiedOn": "2026-12-15",
+            "expires": "2027-03-15",
+            "why": "Last npm publish 2026-05-19, but the Apache project is committed to daily. Same finding as the fancy-echarts grant. Override approved by the owner on 2026-09-13. Renewed 2026-12-15 to 2027-03-15 (previous override verified 2026-09-13, expired 2026-12-13): same finding as the fancy-echarts renewal (release 6.1.0 on 2026-05-19; last commit on master 2026-12-10). Renewed by an agent under the freshness rule (release or commit within 3 months); owner merges."
           }
         },
         "echarts-gl": {
           "reason": "Peer of fancy-echarts, which the showcase demonstrates.",
           "freshness": {
             "mode": "git",
-            "evidence": "https://github.com/ecomfe/echarts-gl (the ECharts team's GL extension for Apache ECharts) -- last commit on master 2026-05-28, same day as npm 2.1.0; later pushes are Dependabot branches",
-            "verifiedOn": "2026-09-13",
-            "expires": "2026-12-13",
-            "why": "Same finding as the fancy-echarts grant. Past the 92-day bar on commits too, so this is NOT a liveness finding: it is the owner's decision (2026-09-13) that fancy-echarts supports Apache ECharts' own 3D extension. It stays an OPTIONAL peer, lazy-loaded only by <EChart3D>. Re-verify at expiry; if ecomfe/echarts-gl is still silent, bring it back to the owner rather than renewing."
+            "evidence": "https://github.com/ecomfe/echarts-gl (the ECharts team's GL extension for Apache ECharts) -- last commit on the default branch (master) 2026-11-07 (a maintainer docs commit, not Dependabot); latest npm release 2.1.0 on 2026-05-28",
+            "verifiedOn": "2026-12-15",
+            "expires": "2027-03-15",
+            "why": "Same finding as the fancy-echarts grant. At the 2026-09-13 verification this was past the 92-day bar on commits too, so it was NOT a liveness finding: it is the owner's decision (2026-09-13) that fancy-echarts supports Apache ECharts' own 3D extension. It stays an OPTIONAL peer, lazy-loaded only by <EChart3D>. Renewed 2026-12-15 to 2027-03-15 (previous override verified 2026-09-13, expired 2026-12-13): same finding as the fancy-echarts renewal (last commit on master 2026-11-07; release 2.1.0 on 2026-05-28). Renewed by an agent under the freshness rule (release or commit within 3 months); owner merges. Re-verify at expiry; if ecomfe/echarts-gl has gone silent again, bring it back to the owner rather than renewing."
           }
         },
         "leaflet": {
@@ -622,10 +622,10 @@
           "reason": "Peer of fancy-map's Google engine adapter.",
           "freshness": {
             "mode": "git",
-            "evidence": "https://github.com/googlemaps/js-api-loader -- last commit on the default branch 2026-09-13",
-            "verifiedOn": "2026-09-13",
-            "expires": "2026-12-13",
-            "why": "Same finding as the fancy-map grant. Override approved by the owner on 2026-09-13."
+            "evidence": "https://github.com/googlemaps/js-api-loader -- last commit on the default branch (main) 2026-12-14; latest npm release 2.1.3 on 2026-09-22",
+            "verifiedOn": "2026-12-15",
+            "expires": "2027-03-15",
+            "why": "Same finding as the fancy-map grant. Override approved by the owner on 2026-09-13. Renewed 2026-12-15 to 2027-03-15 (previous override verified 2026-09-13, expired 2026-12-13): same finding as the fancy-map renewal (release 2.1.3 on 2026-09-22; last commit on main 2026-12-14). Renewed by an agent under the freshness rule (release or commit within 3 months); owner merges."
           }
         },
         "@xterm/xterm": {
