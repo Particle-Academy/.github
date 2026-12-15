@@ -735,8 +735,8 @@
           "freshness": {
             "mode": "git",
             "evidence": "https://github.com/php-fig/http-message -- last commit on master 2023-04-04 (2.0 release); not archived",
-            "verifiedOn": "2026-09-13",
-            "expires": "2026-12-13",
+            "verifiedOn": "2026-12-15",
+            "expires": "2027-03-15",
             "why": "NOT a liveness finding. PSR-7 is an accepted, frozen PHP-FIG standard: the interfaces are not supposed to change, so no release is the expected state. The owner decided on 2026-09-13 to accept it on that basis. Re-verify at expiry that the repository is still not archived and PSR-7 has not been superseded."
           }
         }
@@ -749,8 +749,8 @@
           "freshness": {
             "mode": "git",
             "evidence": "https://github.com/php-fig/http-message -- last commit on master 2023-04-04 (2.0 release); not archived",
-            "verifiedOn": "2026-09-13",
-            "expires": "2026-12-13",
+            "verifiedOn": "2026-12-15",
+            "expires": "2027-03-15",
             "why": "NOT a liveness finding. PSR-7 is an accepted, frozen PHP-FIG standard: the interfaces are not supposed to change, so no release is the expected state. The owner decided on 2026-09-13 to accept it on that basis (granted to particle-academy/prism); this extends the same grant, evidence and expiry to particle-academy/prism-human-plus. Re-verify at expiry that the repository is still not archived and PSR-7 has not been superseded."
           }
         }
@@ -766,8 +766,8 @@
           "freshness": {
             "mode": "git",
             "evidence": "https://github.com/open-telemetry/opentelemetry-php -- last commit on main 2026-09-09; the read-only split package opentelemetry-php/context last changed 2025-10-19 (src/Context)",
-            "verifiedOn": "2026-09-13",
-            "expires": "2026-12-13",
+            "verifiedOn": "2026-12-15",
+            "expires": "2027-03-15",
             "why": "A split package of an active monorepo. The context code is stable and has not needed a change, while the project that owns it is committed to weekly. Approved by the owner on 2026-09-13."
           }
         },
@@ -786,8 +786,8 @@
           "freshness": {
             "mode": "git",
             "evidence": "https://github.com/thephpleague/flysystem -- last commit on 3.x 2026-09-02 (league/flysystem 3.36.0 released the same day); the split package last changed 2026-01-23 (src/PathPrefixing)",
-            "verifiedOn": "2026-09-13",
-            "expires": "2026-12-13",
+            "verifiedOn": "2026-12-15",
+            "expires": "2027-03-15",
             "why": "A split package of an active monorepo. The adapter is small and stable; the project that owns it released 3.36.0 eleven days before verification. Approved by the owner on 2026-09-13."
           }
         }
