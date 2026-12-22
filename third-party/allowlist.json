@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-12-22",
   "docs": "https://github.com/Particle-Academy/.github/blob/main/third-party/README.md",
   "policy": {
     "scope": "direct-only",
@@ -925,6 +925,25 @@
         },
         "globals": {
           "reason": "Node global identifiers for the lint config of the conformance runner and agent scripts."
+        }
+      }
+    },
+    "fancy-passkeys": {
+      "pypi": {
+        "fido2": {
+          "reason": "Yubico's WebAuthn library (python-fido2, BSD-2-Clause, 2.3.0 released 2026-12-08). It does all passkey verification for the Python twin of fancy-passkeys-php (web-auth/webauthn-lib) and fancy-passkeys-js (@simplewebauthn/server); the package writes no cryptography of its own.",
+          "decision": {
+            "scope": "package-only",
+            "owner": "wishborn",
+            "date": "2026-12-17",
+            "questions": [
+              "q_6bbcfaa6"
+            ],
+            "packages": [
+              "fancy-passkeys"
+            ],
+            "note": "Runtime dependency. Its transitive dependencies (cryptography, cffi, pycparser) are inherited."
+          }
         }
       }
     }
