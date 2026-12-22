@@ -280,14 +280,7 @@
       "authors": {},
       "packages": {
         "pytest": {
-          "reason": "The Python test runner for the -py mirror packages.",
-          "freshness": {
-            "mode": "git",
-            "evidence": "https://github.com/pytest-dev/pytest -- commits on the default branch 2026-09-17 and 2026-09-18, pushed 2026-09-20, not archived",
-            "verifiedOn": "2026-09-20",
-            "expires": "2026-12-20",
-            "why": "Last PyPI release 9.1.1 on 2026-06-19, which crossed the 92-day bar on 2026-09-19. The repository is committed to weekly; the project tags slowly, which is the gap this override exists for."
-          }
+          "reason": "The Python test runner for the -py mirror packages."
         },
         "ruff": {
           "reason": "Linter and formatter for the Python packages."
@@ -535,14 +528,7 @@
     "@particle-academy/fancy-git-github": {
       "npm": {
         "octokit": {
-          "reason": "GitHub's own SDK; the library this provider adapter exists to wrap.",
-          "freshness": {
-            "mode": "git",
-            "evidence": "https://github.com/octokit/octokit.js -- pushed 2026-08-14",
-            "verifiedOn": "2026-08-19",
-            "expires": "2026-11-19",
-            "why": "The `octokit` meta-package last published 2025-10-31 while its component packages and repository move constantly. The meta-package's publish date understates the project's activity."
-          }
+          "reason": "GitHub's own SDK; the library this provider adapter exists to wrap."
         }
       }
     },
