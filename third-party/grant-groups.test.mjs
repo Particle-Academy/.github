@@ -213,7 +213,7 @@ test('the 30 Weaver connectors are literal members of laravel-packages', () => {
   assert.equal(CONNECTORS.length, 30);
   const g = real.grantGroups['laravel-packages'];
   for (const c of CONNECTORS) assert.ok(g.members.includes(`particle-academy/${c}-php`), c);
-  assert.equal(g.members.length, 29 + 30);
+  assert.equal(g.members.length, 30 + 30);
   assert.match(g.note, /q_7d592ac6/);
   assert.match(g.note, /q_906c61e0/);
   assert.equal(g.approval, undefined, 'membership, not a pending approval');
