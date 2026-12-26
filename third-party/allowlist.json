@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-26",
   "docs": "https://github.com/Particle-Academy/.github/blob/main/third-party/README.md",
   "policy": {
     "scope": "direct-only",
@@ -963,6 +963,7 @@
         "particle-academy/discord-php",
         "particle-academy/facebook-lead-ads-php",
         "particle-academy/facebook-pages-php",
+        "particle-academy/fancy-audit-log",
         "particle-academy/fancy-captcha",
         "particle-academy/fancy-chat-php",
         "particle-academy/fancy-chat-prism-php",
