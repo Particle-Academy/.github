@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-26",
+  "updated": "2026-12-29",
   "docs": "https://github.com/Particle-Academy/.github/blob/main/third-party/README.md",
   "policy": {
     "scope": "direct-only",
@@ -1042,6 +1042,78 @@
               "packages": ["group:laravel-packages"],
               "minimumVersion": "^13.0",
               "note": "Required (not only require-dev) by the packages that use Illuminate\\Foundation, which has no split package. Framework-free packages with an optional Laravel bridge keep it in require-dev and refuse Laravel <13 with a composer conflict."
+            }
+          }
+        }
+      }
+    },
+    "mobile-packages": {
+      "reason": "Our React Native package and the mobile starter kit. The owner approved these outside packages for them only (q_5473c50b).",
+      "note": "npm lists a moderate advisory in minimatch, reached through Expo's build tools, with no fixed Expo release on 2026-12-30. The owner was told when approving; recheck at each Expo update.",
+      "members": [
+        "@particle-academy/react-native-fancy",
+        "fancy-mobile-starter-kit"
+      ],
+      "npm": {
+        "packages": {
+          "react-native": {
+            "reason": "The framework itself: the peer and test dependency of our native components, and part of every Expo app.",
+            "decision": {
+              "scope": "package-only",
+              "owner": "wishborn",
+              "date": "2026-12-29",
+              "questions": ["q_5473c50b"],
+              "packages": ["group:mobile-packages"]
+            }
+          },
+          "expo": {
+            "reason": "Builds and runs the React Native sample app and the mobile starter kit. Its React Native version is the one we follow.",
+            "decision": {
+              "scope": "package-only",
+              "owner": "wishborn",
+              "date": "2026-12-29",
+              "questions": ["q_5473c50b"],
+              "packages": ["group:mobile-packages"]
+            }
+          },
+          "expo-router": {
+            "reason": "Navigation in the sample app and the mobile starter kit.",
+            "decision": {
+              "scope": "package-only",
+              "owner": "wishborn",
+              "date": "2026-12-29",
+              "questions": ["q_5473c50b"],
+              "packages": ["group:mobile-packages"]
+            }
+          },
+          "react-native-svg": {
+            "reason": "Draws the icons on a phone. Peer of lucide-react-native.",
+            "decision": {
+              "scope": "package-only",
+              "owner": "wishborn",
+              "date": "2026-12-29",
+              "questions": ["q_5473c50b"],
+              "packages": ["group:mobile-packages"]
+            }
+          },
+          "lucide-react-native": {
+            "reason": "The Lucide icon set on a phone, the same icons as on the web.",
+            "decision": {
+              "scope": "package-only",
+              "owner": "wishborn",
+              "date": "2026-12-29",
+              "questions": ["q_5473c50b"],
+              "packages": ["group:mobile-packages"]
+            }
+          },
+          "jest-expo": {
+            "reason": "Tests only: the Jest preset that makes React Native code testable.",
+            "decision": {
+              "scope": "package-only",
+              "owner": "wishborn",
+              "date": "2026-12-29",
+              "questions": ["q_5473c50b"],
+              "packages": ["group:mobile-packages"]
             }
           }
         }
