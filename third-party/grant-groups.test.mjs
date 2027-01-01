@@ -198,7 +198,7 @@ test('the laravel-packages group carries the owner decision and names no applica
 });
 
 // Owner, 2026-11-19, q_7d592ac6 / q_906c61e0: "all of our laravel packages
-// should get the laravel dep". The 30 Weaver connectors are first-party Laravel
+// should get the laravel dep". The 38 Weaver connectors are first-party Laravel
 // packages (laravel/framework in require-dev for their Laravel integration
 // tests), so they join laravel-packages as members; no new approval.
 const CONNECTORS = [
@@ -207,13 +207,15 @@ const CONNECTORS = [
   'google-sheets', 'google-slides', 'hubspot', 'instagram-business', 'linkedin-ads', 'microsoft-outlook',
   'microsoft-teams', 'monday', 'notion', 'resend', 'slack', 'square', 'stripe', 'telegram', 'twilio',
   'youtube', 'zoom',
+  // 2027-01-01: the CRM and meeting connectors the owner ordered that day.
+  'salesforce', 'dynamics-365', 'fireflies', 'fathom', 'read-ai', 'gong', 'webex', 'gotomeeting',
 ];
 
-test('the 30 Weaver connectors are literal members of laravel-packages', () => {
-  assert.equal(CONNECTORS.length, 30);
+test('the 38 Weaver connectors are literal members of laravel-packages', () => {
+  assert.equal(CONNECTORS.length, 38);
   const g = real.grantGroups['laravel-packages'];
   for (const c of CONNECTORS) assert.ok(g.members.includes(`particle-academy/${c}-php`), c);
-  assert.equal(g.members.length, 30 + 30);
+  assert.equal(g.members.length, 30 + 38);
   assert.match(g.note, /q_7d592ac6/);
   assert.match(g.note, /q_906c61e0/);
   assert.equal(g.approval, undefined, 'membership, not a pending approval');
